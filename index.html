@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xingzhi Chen | Personal Website</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f7f7f7;
+        max-width: 1000px;
+        margin: auto;
+        padding: 30px;
+    }
+.profile {
+    background-color: rgba(255, 255, 255, 0.85);
+    text-align: left;
+    padding: 40px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.profile img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    flex-shrink: 0;
+    object-position: 50% 50%;
+    justify-content: center;
+}
+.hero {
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+    border-radius: 20px;
+}
+.social-links {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    color: #0077b5;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+}
+
+nav a {
+    color: #123047;
+    text-decoration: None;
+    font-weight: bold;
+}
+p {
+    line-height: 1.6;
+}
+
+a {
+    color: #0077b5;
+    text-decoration: none;
+}
+.education {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.education-info {
+    flex: 1;
+    line-height: 1.6;
+}
+
+.education img {
+    width: 80px;
+    height: auto;
+}
+
+.project {
+    border-bottom: 1px solid #cccccc;
+    padding: 15px 0;
+}
+
+.project h3 {
+    color: #123047;
+    margin-bottom: 5px;
+}
+
+.project p {
+    margin: 8px 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav a:hover {
+    color: #0077b5;
+}
+
+@media (max-width: 600px) {
+    .profile {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hero {
+        padding: 15px;
+    }
+
+    .social-links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    body {
+        padding: 15px;
+    }
+}
+
+</head>
+<body>
+</style>
+<nav>
+    <a href="#about">Biography</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#misc">Miscellaneous</a>
+</nav>
+<div class="hero">
+    <div class="profile">
+        <img src="profile.jpg" alt="Xingzhi Chen">
+        <div>
+            <h1>Xingzhi Chen （陈行知）</h1>
+            <p>Mathematics student @ UW Seattle</p>
+            <div class="social-links">
+                <a href="https://github.com/">GitHub</a>
+                <a href="https://www.linkedin.com/in/andychen007/">LinkedIn</a>
+                <a href="mailto:xzchen04@uw.edu">Email</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<h2 id="about">Biography</h2>
+<p>
+    Hi, I am a senior undergraduate student majoring in Mathematics
+    at the <a href="https://www.washington.edu/">University of Washington</a>, Seattle.
+</p>
+
+<p>
+    My academic interests include software engineering,
+    artificial intelligence, and autonomous driving.
+</p>
+
+<p>
+    I am currently developing independent software projects
+    and actively seeking research, internship, and full-time 
+    opportunities, particularly in software engineering.
+</p>
+<h2 id="education">Education</h2>
+
+<div class="education">
+    <strong>B.A.</strong>
+
+    <div class="education-info">
+        Sep.2023 - Jun.2027<br>
+        <strong>University of Washington</strong><br>
+        Seattle, WA, U.S.<br>
+        Bachelor of Arts in Mathematics
+    </div>
+
+    <img src="uw.png" alt="UW Logo">
+</div>
+
+<h2 id="projects">Projects</h2>
+
+<div class="project">
+    <h3>Adaptive Cruise Control Simulator</h3>
+    <p>December 2026 - Present</p>
+    <p>
+        A Python-based simulation of an adaptive cruise
+        control system, exploring vehicle dynamics,
+        speed control, and following distance.
+    </p>
+    <p><strong>Technologies:</strong> Python, Matplotlib</p>
+</div>
+
+
+<h2 id="skills">Technical Skills</h2>
+<ul>
+    <li>Python</li>
+    <li>Java</li>
+    <li>Mathematical Modeling</li>
+</ul>
+
+<h2 id="misc">Miscellaneous</h2>
+
+<p>
+    I love driving, working out, playing the guitar,
+    watching movies, and so much more.
+</p>
+
+<ul>
+    <li>Automotive enthusiast with driving experience in over 90 different car models.</li>
+    <li>Self-taught Cantonese speaker.</li>
+    <li>Have kept a daily journal since August 2023.</li>
+    <li>Automotive content creator, with a single post reaching over 320,000 views.</li>
+</ul>
+</body>
+</html>
